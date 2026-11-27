@@ -2,11 +2,7 @@ IRIS AUV Stonefish Simulation Package (ROS 2)
 
 Instructions
 
-<<<<<<< HEAD
-Tested on Ubuntu 26.04 with ROS 2 Lyrical Luth and Stonefish 1.6.
-=======
 Tested on Ubuntu 26.04 with ROS 2 Lyrical Luth and Stonefish 1.6.1. The `master` branch holds this ROS 2 line; the ROS 1 setup is kept on the `ros1` branch (tag `ros1-final`), unsupported. Ubuntu 24.04 / ROS 2 Jazzy is no longer supported.
->>>>>>> 344fd07 (README: Lyrical only; document the ROS 1 archive)
 
 1) Install ROS 2 Lyrical (https://docs.ros.org/en/lyrical/Installation/Ubuntu-Install-Debs.html), including `ros-dev-tools`.
 
