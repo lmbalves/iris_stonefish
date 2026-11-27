@@ -522,7 +522,7 @@
 				<look name="propeller"/>
 			</propeller>
 		</actuator>
-        <comm name="USBL" device_id="1" type="usbl">
+        <comm name="USBL" device_id="1" type="simple_usbl">
             <link name="Vehicle"/>
             <specs min_vertical_fov="0.0" max_vertical_fov="360.0" range="1000.0"/>
             <connect device_id="2" occlusion_test="false"/>

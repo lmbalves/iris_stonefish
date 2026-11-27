@@ -1,12 +1,12 @@
 cmake_minimum_required(VERSION 3.10)
-project(iris_stonefish)
+project(iris_stonefish VERSION 0.2.0)
 
 if(CMAKE_COMPILER_IS_GNUCXX OR CMAKE_CXX_COMPILER_ID MATCHES "Clang")
   add_compile_options(-Wall -Wextra -Wpedantic)
 endif()
 
 find_package(ament_cmake REQUIRED)
-find_package(Stonefish REQUIRED)
+find_package(Stonefish REQUIRED 1.6.1)
 
 # Prints mass, CG, CB, inertia and per-part placement of every robot link in a scenario.
 # Usage: ros2 run iris_stonefish iris_mass_properties <data dir>/ <scenario.scn> [max parts]

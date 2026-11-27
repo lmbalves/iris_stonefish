@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schemaLocation="http://download.ros.org/schema/package_format3.xsd"?>
 <package format="3">
   <name>iris_stonefish</name>
-  <version>0.1.0</version>
+  <version>0.2.0</version>
   <description>IRIS Stonefish simulation package</description>
   <maintainer email="maintainer@example.com">Maintainer Name</maintainer>
   <license>MIT</license>
