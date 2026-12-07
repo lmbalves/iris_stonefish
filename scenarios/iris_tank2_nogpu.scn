@@ -55,10 +55,10 @@
             <link name="Bottom"/>
         </comm>
         <!-- <ros_publisher comm="/net"/>  -->
-	<!-- to load dock  -->
+	<!-- to load dock: it replaces the tag Modem above (both are device_id 2, Stonefish rejects duplicates), so comment that one out. The dock has lights: GPU simulator only. -->
     <!-- <include file= "$(find iris_stonefish)/scenarios/dock.scn"/> -->
 
-    <!-- to load net  -->
+    <!-- to load net: it replaces the tag Modem above (both are device_id 2), so comment that one out -->
     <!-- <include file= "$(find iris_stonefish)/scenarios/net.scn"/> -->
 
     <!-- load the robot scenario file-->

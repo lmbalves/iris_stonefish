@@ -433,9 +433,8 @@
 				<look name="manipulator"/>
 				<compound_transform rpy="0.0 0.0 0.0" xyz="0.0 0.0 0.0"/>
 			</internal_part>
-            <!-- <mass value="8.0"/> -->
-            <inertia xyz="1.0 0.5 0.2"/>
-            <cg xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+            <!-- No <mass>/<inertia>/<cg> here: Stonefish ignores them on a compound body and
+                 computes all three from the parts. Check them with iris_mass_properties. -->
         </base_link>
 
         <sensor name="dynamics" type="odometry" rate="30.0">
