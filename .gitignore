@@ -1,0 +1,7 @@
+# Hillshade previews written by tools/preview_terrain.py. Regenerated on demand from
+# data/terrain_100m.png; not part of the delivered scene.
+data/terrain_preview/
+
+# Python bytecode from running the tools/ scripts.
+__pycache__/
+*.pyc

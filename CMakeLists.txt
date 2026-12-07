@@ -28,4 +28,14 @@ install(
   DESTINATION share/${PROJECT_NAME}/data
 )
 
+# Terrain generator and its hillshade preview. Not run at build time: the heightmap it
+# produces (data/terrain_100m.png) is version controlled, because regenerating it is a
+# deliberate act that changes the scene. Run it by hand after editing the generator:
+#   ros2 run iris_stonefish make_wreck_terrain.py
+install(PROGRAMS
+  tools/make_wreck_terrain.py
+  tools/preview_terrain.py
+  DESTINATION lib/${PROJECT_NAME}
+)
+
 ament_package()

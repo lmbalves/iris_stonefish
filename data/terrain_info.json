@@ -1,0 +1,36 @@
+{
+  "grid": 1024,
+  "size_m": 100.0,
+  "cell_m": 0.09775,
+  "seafloor_flat_z": 30.0,
+  "hlift_min": -0.9758,
+  "hlift_max": 6.8826,
+  "xml_height": 7.8584,
+  "xml_world_z": 30.9758,
+  "world_z_range_ned": [
+    23.117,
+    30.976
+  ],
+  "roundtrip_error_mm": 0.06,
+  "wreck_centre_ned": [
+    -6.0,
+    4.0
+  ],
+  "wreck_yaw_deg": 34.0,
+  "wreck_extent_m": {
+    "nose_to_tail_u": [
+      -24.2,
+      12.4
+    ],
+    "span_v": [
+      -15.4,
+      15.1
+    ]
+  },
+  "pinger_ned": [
+    -20.956,
+    -5.123,
+    23.246
+  ],
+  "pinger_note": "aft fuselage, where the FDR/CVR black boxes are"
+}
