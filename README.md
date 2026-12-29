@@ -49,7 +49,7 @@ This uses `scenarios/iris_tank2_nogpu.scn` / `iris_full_nogpu.scn`, a copy of th
 Aircraft wreck site (graphical only): the vehicle over a sunken airliner in 25-30 m of water, with the tag as the black-box pinger in the aft fuselage:
 
     ros2 launch iris_stonefish iris_wreck.launch.py
-    ros2 launch iris_stonefish iris_wreck_estimated.launch.py   # range-only, via tag_range_estimator
+    ros2 launch iris_stonefish iris_wreck_estimated.launch.py   # range-only, via tag_range_estimator, with live plots (use_plot:=false to skip)
 
 The seabed occludes the pinger, so expect dropouts when the wreck is between the vehicle and the tag.
 
