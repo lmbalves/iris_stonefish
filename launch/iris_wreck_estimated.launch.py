@@ -1,9 +1,8 @@
 """IRIS over the sunken aircraft wreck, graphical simulator, range-only estimator.
 
 Same world as iris_wreck.launch.py, but the pilot is driven by tag_range_estimator:
-the USBL gives ranges only (bearing ignored) and the tag position is solved from them.
-The pinger depth is known (it is at a fixed point in the wreck), so `tag_depth` is set,
-which removes the mirror ambiguity the estimator otherwise has on a depth-flat loiter.
+the USBL gives ranges only (bearing ignored) and the full 3D tag position, depth
+included, is solved from them. The pinger depth is not given to the estimator.
 """
 from launch import LaunchDescription
 from launch.actions import IncludeLaunchDescription, DeclareLaunchArgument
@@ -13,23 +12,16 @@ from launch.substitutions import LaunchConfiguration, PathJoinSubstitution
 from launch_ros.actions import Node
 from launch_ros.substitutions import FindPackageShare
 
-# terrain_info.json (bug_hunt/wreck): the pinger sits on the aft-fuselage crown,
-# NED z 23.246. Keep this in step with scenarios/iris_wreck.scn if the pinger moves.
-PINGER_DEPTH = '23.25'
-
 
 def generate_launch_description():
     use_estimator = LaunchConfiguration('use_estimator')
     radius = LaunchConfiguration('radius')
-    tag_depth = LaunchConfiguration('tag_depth')
 
     return LaunchDescription([
         DeclareLaunchArgument('use_estimator', default_value='true',
                               description='true: range-only estimator + estimated_acoustic_pilot'),
         DeclareLaunchArgument('radius', default_value='3.0',
                               description='Orbit radius around the tag [m]'),
-        DeclareLaunchArgument('tag_depth', default_value=PINGER_DEPTH,
-                              description='Known tag depth, NED down [m]; removes the mirror ambiguity'),
 
         IncludeLaunchDescription(
             PythonLaunchDescriptionSource([
@@ -63,7 +55,6 @@ def generate_launch_description():
                 'window': 40,
                 'min_pings': 12,
                 'converged_std': 0.3,
-                'tag_depth': tag_depth,
             }]
         ),
         Node(
