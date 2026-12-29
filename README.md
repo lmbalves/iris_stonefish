@@ -46,10 +46,11 @@ Headless (no window, no GPU needed), e.g. for control tests or scripted runs:
 
 This uses `scenarios/iris_tank2_nogpu.scn` / `iris_full_nogpu.scn`, a copy of the vehicle without the cameras (Stonefish console mode rejects vision sensors). Keep `iris_full_nogpu.scn` in sync with `iris_full.scn` when editing the vehicle.
 
-Aircraft wreck site (graphical only): the vehicle over a sunken airliner in 25-30 m of water, with the tag as the black-box pinger in the aft fuselage:
+Aircraft wreck site: the vehicle over a sunken airliner in 25-30 m of water, with the tag as the black-box pinger in the aft fuselage:
 
     ros2 launch iris_stonefish iris_wreck.launch.py
     ros2 launch iris_stonefish iris_wreck_estimated.launch.py   # range-only, via tag_range_estimator, with live plots (use_plot:=false to skip)
+    ros2 launch iris_stonefish iris_wreck_estimated_nogpu.launch.py   # the same, headless (plot_window:=false to only record)
 
 The seabed occludes the pinger, so expect dropouts when the wreck is between the vehicle and the tag.
 
